@@ -1,0 +1,512 @@
+Projectiles: {
+	zhanji.DisplayName: zhanji
+	taijinP.DisplayName: taijin P
+	StylistKilLaKillScissorsIWishP.DisplayName: Stylist Kil La Kill Scissors I Wish P
+	InfluxWaverP.DisplayName: Influx Waver P
+	hl.DisplayName: hl
+	AdamantiteSwordP.DisplayName: Adamantite Sword P
+	yingyoyoProject.DisplayName: yingyoyo Project
+	xuehua.DisplayName: xuehua
+	xiyoyoProject.DisplayName: xiyoyo Project
+	wuyoyoProject.DisplayName: wuyoyo Project
+	TungstenSpearP.DisplayName: Tungsten Spear P
+	tongyoyoProject.DisplayName: tongyoyo Project
+	TitaniumyoyoProjectShadow.DisplayName: Titaniumyoyo Project Shadow
+	TitaniumyoyoP.DisplayName: Titaniumyoyo P
+	TinSpearP.DisplayName: Tin Spear P
+	tieyoyoProject.DisplayName: tieyoyo Project
+	szcq1.DisplayName: szcq1
+	slzdP.DisplayName: slzd P
+	SilverSpearP.DisplayName: Silver Spear P
+	Shedan.DisplayName: Shedan
+	qianyoyoProject.DisplayName: qianyoyo Project
+	PlatinumSpearP.DisplayName: Platinum Spear P
+	caidandanmu.DisplayName: caidandanmu
+	OrichalcumyoyoProjectShadow.DisplayName: Orichalcumyoyo Project Shadow
+	OrichalcumyoyoProject.DisplayName: Orichalcumyoyo Project
+	nhzlP.DisplayName: nhzl P
+	MythrilyoyoP.DisplayName: Mythrilyoyo P
+	LuminousCrystalThornsP.DisplayName: Luminous Crystal Thorns P
+	LeadSpearP.DisplayName: Lead Spear P
+	jq.DisplayName: jq
+	jingyoyoProject.DisplayName: jingyoyo Project
+	JavelinP.DisplayName: Javelin P
+	IronSpearP.DisplayName: Iron Spear P
+	HLLWP.DisplayName: H L L W P
+	guyoyoProjectShadow.DisplayName: guyoyo Project Shadow
+	guyoyoProject.DisplayName: guyoyo Project
+	GSPHit.DisplayName: G S P Hit
+	GramSwordP.DisplayName: Gram Sword P
+	GoldSpearP.DisplayName: Gold Spear P
+	GladiusStabP.DisplayName: Gladius Stab P
+	flzn.DisplayName: flzn
+	FlyingStartChartP.DisplayName: Flying Start Chart P
+	CrystalBroadswordP.DisplayName: Crystal Broadsword P
+	CopperSpearP.DisplayName: Copper Spear P
+	chgP.DisplayName: chg P
+	boyoyoProject.DisplayName: boyoyo Project
+	bingzhui.DisplayName: bingzhui
+	BeestingP.DisplayName: Beesting P
+	BeekeeperP.DisplayName: Beekeeper P
+	bajinyoyoProject.DisplayName: bajinyoyo Project
+	AshWindU.DisplayName: Ash Wind U
+	AshWindP.DisplayName: Ash Wind P
+	AdamantiteyoyoProject.DisplayName: Adamantiteyoyo Project
+}
+
+Items: {
+	yingyoyo: {
+		Tooltip: ""
+		DisplayName: Silver Yoyo
+	}
+
+	xiyoyo: {
+		Tooltip: ""
+		DisplayName: Tin Yoyo
+	}
+
+	wuyoyo: {
+		Tooltip: ""
+		DisplayName: Tungsten Yoyo
+	}
+
+	Wanmeiheian: {
+		Tooltip: A sharp weapon
+		DisplayName: Shadow Cleaver
+	}
+
+	TungstenSpear: {
+		Tooltip: ""
+		DisplayName: Tungsten Spear
+	}
+
+	tongyoyo: {
+		Tooltip: ""
+		DisplayName: Copper Yoyo
+	}
+
+	Titaniumyoyo: {
+		Tooltip: Hitting an enemy spawns two titanium shards orbiting the yoyo
+		DisplayName: Titanium Yoyo
+	}
+
+	TinSpear: {
+		Tooltip: ""
+		DisplayName: Tin Spear
+	}
+
+	tieyoyo: {
+		Tooltip: ""
+		DisplayName: Iron Yoyo
+	}
+
+	szcq: {
+		Tooltip: A relatively handy long spear
+		DisplayName: Stone Spear
+	}
+
+	slzd: {
+		Tooltip: This blade packs great power
+		DisplayName: Skullcrusher Cleaver
+	}
+
+	SilverSpear: {
+		Tooltip: ""
+		DisplayName: Silver Spear
+	}
+
+	qianyoyo: {
+		Tooltip: ""
+		DisplayName: Lead Yoyo
+	}
+
+	PlatinumSpear: {
+		Tooltip: ""
+		DisplayName: Platinum Spear
+	}
+
+	Orichalcumyoyo: {
+		Tooltip:
+			'''
+			Hit enemies three times to spawn petal projectiles
+			They travel in a six-petal flower pattern
+			'''
+		DisplayName: Orichalcum Yoyo
+	}
+
+	ningbingfazhang: {
+		Tooltip:
+			'''
+			Left click scatters several ice cones
+			Right click fires a snowflake; the snowflake bursts into ice cones when it disappears
+			'''
+		DisplayName: Ice Conjuring Staff
+	}
+
+	nhzl: {
+		Tooltip:
+			'''
+			Unstoppable;
+			No marker damage. Instead, hitting enemies grants you a buff;
+			This buff gives you increased damage and movement speed for a short time;
+			'''
+		DisplayName: Queen's Decree
+	}
+
+	Mythrilyoyo: {
+		Tooltip: Hitting enemies inflicts armor break for 8 seconds, with a 4 second cooldown after it ends
+		DisplayName: Mythril Yoyo
+	}
+
+	LuminousCrystalThorns: {
+		Tooltip: Stab enemies at extreme speed
+		DisplayName: Luminous Crystal Thorns
+	}
+
+	LeadSpear: {
+		Tooltip: ""
+		DisplayName: Lead Spear
+	}
+
+	jingyoyo: {
+		Tooltip: So precious
+		DisplayName: Gold Yoyo
+	}
+
+	Javelin: {
+		Tooltip: ""
+		DisplayName: Iron Javelin
+	}
+
+	IronSpear: {
+		Tooltip: ""
+		DisplayName: Iron Spear
+	}
+
+	HolyLawLongbow: {
+		Tooltip:
+			'''
+			Elegant;
+			Converts wooden arrows into powerful Holy Law Arrows that can pierce 3 enemies;
+			Other arrows can pierce 2 enemies;
+			'''
+		DisplayName: Holy Law Longbow
+	}
+
+	guyoyo: {
+		Tooltip:
+			'''
+			Hitting an enemy spawns a phantom that chases enemies
+			Maximum one phantom at a time
+			'''
+		DisplayName: Cobalt Yoyo
+	}
+
+	GramSword: {
+		Tooltip:
+			'''
+			Though once broken, it remains formidable
+			Fires projectiles diagonally upward upon hitting an enemy
+			'''
+		DisplayName: Gram Sword
+	}
+
+	GoldSpear: {
+		Tooltip: ""
+		DisplayName: Gold Spear
+	}
+
+	FlyingStartChart: {
+		Tooltip: Up to 3 can exist at once, capable of piercing enemies
+		DisplayName: Returning Star Disc
+	}
+
+	Feicuigong: {
+		Tooltip: Bow with improved accuracy and projectile speed
+		DisplayName: Emerald Bow
+	}
+
+	DoubleGun: {
+		Tooltip: Wonderful beyond words
+		DisplayName: Dual Pistols
+	}
+
+	CrystalBroadsword: {
+		Tooltip: Shoots a crystal every two swings
+		DisplayName: Crystal Broadsword
+	}
+
+	CopperSpear: {
+		Tooltip: ""
+		DisplayName: Copper Spear
+	}
+
+	chg: {
+		Tooltip:
+			'''
+			Awaken vitality
+			Possesses the hit-speed boost effect of the Emerald Bow
+			'''
+		DisplayName: Emerald Radiance Bow
+	}
+
+	boyoyo: {
+		Tooltip: ""
+		DisplayName: Platinum Yoyo
+	}
+
+	Beesting: {
+		Tooltip: Poisons enemies and summons small bees on hit
+		DisplayName: Bee Sting
+	}
+
+	Beekeeper: {
+		Tooltip: Summons small bees when swung, flail fires spikes when thrown
+		DisplayName: Beekeeper
+	}
+
+	bajinyoyo: {
+		Tooltip: Restores 1 HP to the player every 3 hits
+		DisplayName: Palladium Yoyo
+	}
+
+	AshWind: {
+		Tooltip: Summon and control a mini burning storm eye while in use
+		DisplayName: Ash Gale
+	}
+
+	agwsd: {
+		Tooltip:
+			'''
+			Hits apply burning to enemies
+			A blade that burns with every strike
+			'''
+		DisplayName: Flame Blade
+	}
+
+	Adamantiteyoyo: {
+		Tooltip:
+			'''
+			Each hit on an enemy grants +1% critical strike chance and damage
+			Caps at 12%
+			'''
+		DisplayName: Adamantite Yoyo
+	}
+
+	caidan: {
+		Tooltip:
+			'''
+			What can it do?
+			Summon an egg
+			'''
+		DisplayName: Mysterious Egg
+	}
+
+	Mold: {
+		Tooltip: Gems can be placed inside to gain different powers
+		DisplayName: Gem Alignment Mold
+	}
+
+	zm: {
+		Tooltip:
+			'''
+			Seems quite warm
+			But provides no defense
+			'''
+		DisplayName: Snowgnome Felt Hat
+	}
+
+	Vortex: {
+		Tooltip:
+			'''
+			Harness the power of the Vortex;
+			+18% ranged damage;
+			+6 armor penetration;
+			+12% critical strike chance;
+			'''
+		DisplayName: Vortex Emblem
+	}
+
+	Stardust: {
+		Tooltip:
+			'''
+			Cosmic plague shining bright;
+			+1 minion slot;
+			+1 sentry slot;
+			+13% summon damage;
+			Whip swing speed increased by 15%;
+			Whip range increased by 20%;
+			'''
+		DisplayName: Stardust Emblem
+	}
+
+	Solar: {
+		Tooltip:
+			'''
+			The fury of the cosmos building to erupt;
+			+18% melee damage;
+			+8% melee speed;
+			+12% critical strike chance;
+			'''
+		DisplayName: Solar Emblem
+	}
+
+	sc: {
+		Tooltip:
+			'''
+			Thanks for subscribing to this mod!
+			Slightly boosts movement and mining speed;
+			+1 tile placement range
+			'''
+		DisplayName: Terraria Exploration Manual
+	}
+
+	Nebula: {
+		Tooltip:
+			'''
+			Secrets of the cosmos stored within;
+			+14% magic damage;
+			+60 maximum mana;
+			+8% magic critical strike chance;
+			Improved mana regeneration;
+			-25% mana consumption;
+			Reduced mana recovery delay;
+			'''
+		DisplayName: Nebula Emblem
+	}
+
+	MoldTopaz: {
+		Tooltip:
+			'''
+			Grants powerful defensive capability
+			+3 defense;
+			5% damage reduction
+			'''
+		DisplayName: Gem Mold (Topaz)
+	}
+
+	MoldSapphire: {
+		Tooltip:
+			'''
+			Mana surges through your hands
+			+20 maximum mana
+			Increased mana regeneration
+			-10% mana consumption
+			'''
+		DisplayName: Gem Mold (Sapphire)
+	}
+
+	MoldRuby: {
+		Tooltip:
+			'''
+			You yearn to survive
+			+20 maximum life;
+			+2 life regeneration;
+			'''
+		DisplayName: Gem Mold (Ruby)
+	}
+
+	MoldEmerald: {
+		Tooltip:
+			'''
+			Light as wind
+			Increases movement speed and jump height
+			'''
+		DisplayName: Gem Mold (Emerald)
+	}
+
+	MoldDiamond: {
+		Tooltip:
+			'''
+			You gain armor penetration and critical strike chance
+			3 armor penetration;
+			5% critical strike chance;
+			'''
+		DisplayName: Gem Mold (Diamond)
+	}
+
+	MoldAmethyst: {
+		Tooltip:
+			'''
+			Your summons follow you more faithfully
+			+8% summon damage
+			+8% whip damage
+			When your summons or whip hit an enemy, your whip gets strengthened. This effect has a 6 second cooldown
+			'''
+		DisplayName: Gem Mold (Amethyst)
+	}
+
+	MoldAmber: {
+		Tooltip:
+			'''
+			Looks like it was just taken from a pharaoh's tomb.
+			+8% ranged damage;
+			+5% critical strike chance;
+			When wearing Fossil armor, damaging enemies spawn runes above them to strike foes.
+			'''
+		DisplayName: Gem Mold (Amber)
+	}
+
+	hd: {
+		Tooltip:
+			'''
+			+2 defense
+			If you haven't taken damage for a period of time, the shield grants 17% damage reduction and 85% knockback resistance on your next hit
+			4 second cooldown
+			'''
+		DisplayName: Guardian Bulwark
+	}
+
+	CursedBloodSkull: {
+		Tooltip:
+			'''
+			Maximum health set to 75% of original value
+			+18% damage
+			+7% critical strike chance when health is above half
+			+15% critical strike chance when health is below half
+			'''
+		DisplayName: Cursed Blood Skull
+	}
+
+	RoyalWings: {
+		DisplayName: Royal Wings
+		Tooltip: ""
+	}
+}
+
+Buffs: {
+	zijingzhichu: {
+		Description: Your whip is empowered
+		DisplayName: Amethyst Touch
+	}
+
+	caidanbuff: {
+		Description: It is curious
+		DisplayName: A Hatched Egg
+	}
+
+	nhzl: {
+		Description:
+			'''
+			Blessing of the Queen, unstoppable
+			Grants some armor penetration;
+			+20% damage and +15% movement speed, lasts 2.5 seconds
+			'''
+		DisplayName: Queen's Majesty
+	}
+
+	MythrilyoyoBuff: {
+		Description: Grants the player 4 melee armor penetration
+		DisplayName: Mythril Etch
+	}
+
+	hdCD: {
+		Description: This shield cannot offer further protection while this buff is active
+		DisplayName: Bulwark Effect Cooldown
+	}
+
+	firstbuff: {
+		Description: Emerald power boosts your movement speed by 12%
+		DisplayName: Emerald Power
+	}
+}

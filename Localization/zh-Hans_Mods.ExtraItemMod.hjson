@@ -1,0 +1,513 @@
+Projectiles: {
+	zhanji.DisplayName: zhanji
+	taijinP.DisplayName: taijin P
+	StylistKilLaKillScissorsIWishP.DisplayName: Stylist Kil La Kill Scissors I Wish P
+	InfluxWaverP.DisplayName: Influx Waver P
+	hl.DisplayName: hl
+	AdamantiteSwordP.DisplayName: Adamantite Sword P
+	yingyoyoProject.DisplayName: yingyoyo Project
+	xuehua.DisplayName: xuehua
+	xiyoyoProject.DisplayName: xiyoyo Project
+	wuyoyoProject.DisplayName: wuyoyo Project
+	TungstenSpearP.DisplayName: Tungsten Spear P
+	tongyoyoProject.DisplayName: tongyoyo Project
+	TitaniumyoyoProjectShadow.DisplayName: Titaniumyoyo Project Shadow
+	TitaniumyoyoP.DisplayName: Titaniumyoyo P
+	TinSpearP.DisplayName: Tin Spear P
+	tieyoyoProject.DisplayName: tieyoyo Project
+	szcq1.DisplayName: szcq1
+	slzdP.DisplayName: slzd P
+	SilverSpearP.DisplayName: Silver Spear P
+	Shedan.DisplayName: Shedan
+	qianyoyoProject.DisplayName: qianyoyo Project
+	PlatinumSpearP.DisplayName: Platinum Spear P
+	caidandanmu.DisplayName: caidandanmu
+	OrichalcumyoyoProjectShadow.DisplayName: Orichalcumyoyo Project Shadow
+	OrichalcumyoyoProject.DisplayName: Orichalcumyoyo Project
+	nhzlP.DisplayName: nhzl P
+	MythrilyoyoP.DisplayName: Mythrilyoyo P
+	LuminousCrystalThornsP.DisplayName: Luminous Crystal Thorns P
+	LeadSpearP.DisplayName: Lead Spear P
+	jq.DisplayName: jq
+	jingyoyoProject.DisplayName: jingyoyo Project
+	JavelinP.DisplayName: Javelin P
+	IronSpearP.DisplayName: Iron Spear P
+	HLLWP.DisplayName: H L L W P
+	guyoyoProjectShadow.DisplayName: guyoyo Project Shadow
+	guyoyoProject.DisplayName: guyoyo Project
+	GSPHit.DisplayName: G S P Hit
+	GramSwordP.DisplayName: Gram Sword P
+	GoldSpearP.DisplayName: Gold Spear P
+	GladiusStabP.DisplayName: Gladius Stab P
+	flzn.DisplayName: flzn
+	FlyingStartChartP.DisplayName: Flying Start Chart P
+	CrystalBroadswordP.DisplayName: Crystal Broadsword P
+	CopperSpearP.DisplayName: Copper Spear P
+	chgP.DisplayName: chg P
+	boyoyoProject.DisplayName: boyoyo Project
+	bingzhui.DisplayName: bingzhui
+	BeestingP.DisplayName: Beesting P
+	BeekeeperP.DisplayName: Beekeeper P
+	bajinyoyoProject.DisplayName: bajinyoyo Project
+	AshWindU.DisplayName: Ash Wind U
+	AshWindP.DisplayName: Ash Wind P
+	AdamantiteyoyoProject.DisplayName: Adamantiteyoyo Project
+}
+
+Items: {
+	yingyoyo: {
+		Tooltip: ""
+		DisplayName: 银悠悠球
+	}
+
+	xiyoyo: {
+		Tooltip: ""
+		DisplayName: 锡悠悠球
+	}
+
+	wuyoyo: {
+		Tooltip: ""
+		DisplayName: 钨悠悠球
+	}
+
+	Wanmeiheian: {
+		Tooltip: 一把利器
+		DisplayName: 暗影斩刀
+	}
+
+	TungstenSpear: {
+		Tooltip: ""
+		DisplayName: 钨枪
+	}
+
+	tongyoyo: {
+		Tooltip: ""
+		DisplayName: 铜悠悠球
+	}
+
+	Titaniumyoyo: {
+		Tooltip: 命中敌人生成两片环绕在悠悠球的钛金碎片
+		DisplayName: 钛金悠悠球
+	}
+
+	TinSpear: {
+		Tooltip: ""
+		DisplayName: 锡枪
+	}
+
+	tieyoyo: {
+		Tooltip: ""
+		DisplayName: 铁悠悠球
+	}
+
+	szcq: {
+		Tooltip: 一把相对趁手的长枪
+		DisplayName: 石制长枪
+	}
+
+	slzd: {
+		Tooltip: 这刀有力气
+		DisplayName: 碎颅斩刀
+	}
+
+	SilverSpear: {
+		Tooltip: ""
+		DisplayName: 银枪
+	}
+
+	qianyoyo: {
+		Tooltip: ""
+		DisplayName: 铅悠悠球
+	}
+
+	PlatinumSpear: {
+		Tooltip: ""
+		DisplayName: 铂金枪
+	}
+
+	Orichalcumyoyo: {
+		Tooltip:
+			'''
+			命中敌人三次生成花瓣弹幕
+			做六瓣花的图案运动
+			'''
+		DisplayName: 山铜悠悠球
+	}
+
+	ningbingfazhang: {
+		Tooltip:
+			'''
+			左键散射几枚冰锥
+			右键射出一片雪花，雪花在消失时会爆出几枚冰锥
+			'''
+		DisplayName: 凝冰法杖
+	}
+
+	nhzl: {
+		Tooltip:
+			'''
+			所向披靡；
+			没有标记伤害，取而代之的是命中敌人时会为你增加一个增益；
+			该增益让你在短时间内获得更高的伤害与移动速度；
+			'''
+		DisplayName: 女皇诏令
+	}
+
+	Mythrilyoyo: {
+		Tooltip: 命中敌人赋予破甲效果，持续八秒，结束后冷却四秒
+		DisplayName: 秘银悠悠球
+	}
+
+	LuminousCrystalThorns: {
+		Tooltip: 以极快的速度刺向敌人
+		DisplayName: 流光晶刺
+	}
+
+	LeadSpear: {
+		Tooltip: ""
+		DisplayName: 铅枪
+	}
+
+	jingyoyo: {
+		Tooltip: 如此珍贵
+		DisplayName: 黄金悠悠球
+	}
+
+	Javelin: {
+		Tooltip: ""
+		DisplayName: 铁制投矛
+	}
+
+	IronSpear: {
+		Tooltip: ""
+		DisplayName: 铁枪
+	}
+
+	HolyLawLongbow: {
+		Tooltip:
+			'''
+			精美；
+			将木箭转化为强力的圣律箭，可穿透三次敌人；
+			其余箭矢则可穿透两次敌人；
+			'''
+		DisplayName: 圣律长弓
+	}
+
+	guyoyo: {
+		Tooltip:
+			'''
+			命中敌人生成一个幻影，追逐敌人
+			最多存在一个
+			'''
+		DisplayName: 钴悠悠球
+	}
+
+	GramSword: {
+		Tooltip:
+			'''
+			即使断裂过，但仍旧强悍
+			命中敌人从斜上方射出弹幕
+			'''
+		DisplayName: 英雄长剑
+	}
+
+	GoldSpear: {
+		Tooltip: ""
+		DisplayName: 金枪
+	}
+
+	FlyingStartChart: {
+		Tooltip: 最多存在三个，可穿透敌人
+		DisplayName: 回飞星盘
+	}
+
+	Feicuigong: {
+		Tooltip: 精度与弹速更好的弓
+		DisplayName: 翡翠弓
+	}
+
+	DoubleGun: {
+		Tooltip: 妙不可言
+		DisplayName: 双持手枪
+	}
+
+	CrystalBroadsword: {
+		Tooltip: 每两次挥舞射出一个水晶
+		DisplayName: 水晶弯刃
+	}
+
+	CopperSpear: {
+		Tooltip: ""
+		DisplayName: 铜枪
+	}
+
+	chg: {
+		Tooltip:
+			'''
+			唤醒生机
+			拥有翡翠弓的命中加速效果
+			'''
+		DisplayName: 翠华弓
+	}
+
+	boyoyo: {
+		Tooltip: ""
+		DisplayName: 铂金悠悠球
+	}
+
+	Beesting: {
+		Tooltip: 可使敌人中毒，命中时召唤小蜜蜂
+		DisplayName: 蜂刺
+	}
+
+	Beekeeper: {
+		Tooltip: 挥舞时召唤小蜜蜂，甩出链球射出尖刺
+		DisplayName: 蜂农
+	}
+
+	bajinyoyo: {
+		Tooltip: 每命中3次为玩家回复1的血量
+		DisplayName: 钯金悠悠球
+	}
+
+	AshWind: {
+		Tooltip: 使用时操控一个被点燃的迷你风暴眼
+		DisplayName: 烬风
+	}
+
+	agwsd: {
+		Tooltip:
+			'''
+			击中敌人造成燃烧效果
+			一刀一刀燃烧刀
+			'''
+		DisplayName: 火刀
+	}
+
+	Adamantiteyoyo: {
+		Tooltip:
+			'''
+			每次命中敌人增加百分之一的暴击率与伤害
+			最多叠加到12%
+			'''
+		DisplayName: 精金悠悠球
+	}
+
+	caidan: {
+		Tooltip:
+			'''
+			它可以干什么？
+			召唤一只蛋
+			'''
+		DisplayName: 神秘彩蛋
+	}
+
+	Mold: {
+		Tooltip: 可以把宝石放置其中，获得不一样的力量
+		DisplayName: 宝石契合模具
+	}
+
+	zm: {
+		Tooltip:
+			'''
+			似乎很暖和
+			但不能提供防御
+			'''
+		DisplayName: 小雪怪毡帽
+	}
+
+	Vortex: {
+		Tooltip:
+			'''
+			使漩涡的能量为你所用;
+			增加18%的远程伤害;
+			增加6点穿甲;
+			增加12%的暴击率;
+			'''
+		DisplayName: 星璇徽章
+	}
+
+	Stardust: {
+		Tooltip:
+			'''
+			璀璨的宇宙瘟疫;
+			增加1个召唤栏位;
+			增加1个哨兵栏位;
+			增加13%的召唤伤害;
+			鞭子的挥舞速度增加15%;
+			鞭子范围增加20%;
+			'''
+		DisplayName: 星尘徽章
+	}
+
+	Solar: {
+		Tooltip:
+			'''
+			宇宙的怒焰积压欲爆;
+			增加18%的近战伤害;
+			增加8%的近战速度;
+			增加12%的暴击率;   
+			'''
+		DisplayName: 日耀徽章
+	}
+
+	sc: {
+		Tooltip:
+			'''
+			感谢订阅此模组！
+			增加少许移动与挖掘速度；
+			你的放置范围+1
+			'''
+		DisplayName: 泰拉探险手册
+	}
+
+	Nebula: {
+		Tooltip:
+			'''
+			宇宙的奥秘珍藏于此;
+			增加14%的法术伤害;
+			最大魔力值增加60;
+			魔法暴击增加8%;
+			魔力再生速度提升;
+			减少25%的魔力消耗;
+			减少回复魔力的延迟;
+			'''
+		DisplayName: 星云徽章
+	}
+
+	MoldTopaz: {
+		Tooltip:
+			'''
+			给予你强力的防御能力
+			+3防御；
+			5%伤害减免
+			'''
+		DisplayName: 宝石模具（黄玉）
+	}
+
+	MoldSapphire: {
+		Tooltip:
+			'''
+			魔力涌现双手
+			+20最大魔力
+			增加魔力再生
+			-10%魔力消耗
+			'''
+		DisplayName: 宝石模具（蓝玉）
+	}
+
+	MoldRuby: {
+		Tooltip:
+			'''
+			你渴望活下去
+			+20最大生命;
+			+2生命再生；
+			'''
+		DisplayName: 宝石模具(红玉）
+	}
+
+	MoldEmerald: {
+		Tooltip:
+			'''
+			轻盈如风
+			增加移动速度与跳跃高度
+			'''
+		DisplayName: 宝石模具（翡翠）
+	}
+
+	MoldDiamond: {
+		Tooltip:
+			'''
+			你获得了破防能力，并为你提供暴击率
+			3护甲穿透;
+			5%暴击；
+			'''
+		DisplayName: 宝石模具（钻石）
+	}
+
+	MoldAmethyst: {
+		Tooltip:
+			'''
+			你的召唤物更加坚定地追随着你
+			+8%召唤伤害
+			+8%鞭子伤害
+			当你的召唤物或鞭子命中敌人时，你的鞭子获得强化，此效果有6秒冷却
+			'''
+		DisplayName: 宝石模具（紫晶）
+	}
+
+	MoldAmber: {
+		Tooltip:
+			'''
+			看着像刚从法老墓室里取出来的一样。
+			增加8%远程伤害；
+			增加5%暴击；
+			当你身穿化石套时，对敌人造成伤害会从敌人上空生成符文，对敌人进行打击.
+			'''
+		DisplayName: 宝石模具（琥珀）
+	}
+
+	hd: {
+		Tooltip:
+			'''
+			+2防御
+			在一定时间内未受击时，下一次受击此盾可为你提供17%的伤害减免与85%的击退抗性
+			冷却时间4秒
+			'''
+		DisplayName: 护卫坚盾
+	}
+
+	CursedBloodSkull: {
+		Tooltip:
+			'''
+			一笔交易
+			最大生命值设置为原来的75%
+			增加18%伤害
+			当生命值大于一半时，增加7%的暴击
+			当生命值小于一半时，增加15%的暴击
+			'''
+		DisplayName: 血咒头骨
+	}
+
+	RoyalWings: {
+		DisplayName: 皇家之翼
+		Tooltip: ""
+	}
+}
+
+Buffs: {
+	zijingzhichu: {
+		Description: 你的鞭子被强化了
+		DisplayName: 紫晶之触
+	}
+
+	caidanbuff: {
+		Description: 它很好奇
+		DisplayName: 一只破壳的彩蛋
+	}
+
+	nhzl: {
+		Description:
+			'''
+			女皇的祝福，所向披靡
+			获得一点穿甲效果；
+			获得20%的伤害提升与15%的移动速度提升，持续2.5秒
+			'''
+		DisplayName: 女皇威严
+	}
+
+	MythrilyoyoBuff: {
+		Description: 赋予玩家4点近战穿透能力
+		DisplayName: 秘银蚀刻
+	}
+
+	hdCD: {
+		Description: 该buff生效期间此盾无法为你提供进一步保护
+		DisplayName: 坚盾效果冷却
+	}
+
+	firstbuff: {
+		Description: 翡翠的力量使你移动速度提高12%
+		DisplayName: 翡翠之力
+	}
+}
