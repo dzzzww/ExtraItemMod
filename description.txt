@@ -1,13 +1,12 @@
-1.0.10新公告：
--新增了英文中文双语翻译
--部分武器贴图更新
--平调了部分武器的数值
--修复了已查明的BUG
--对boss数值进行增强
+1.1新公告：
+-新增山铜，秘银法杖；
+-水晶制的两把近战武器升级；
+-飞刀(神圣宝箱怪掉落)优化逻辑；
 =====================
-1.0.10 New Announcement:
-- Added English and Chinese bilingual translation
-- Updated textures for some weapons
-- Balanced the stats of some weapons
--Fixed known bugs.
--Increased boss stats.
+1.1 Update Notes:
+-Added Orichalcum and Mythril Staves.
+-Buffed the two crystal melee weapons.
+-Optimized the mechanics of the Flying Knife (dropped by BigMimicHallow).
+=====================
+Now available on GitHub. Feel free to check it out!
+现已在 GitHub 上可查看。欢迎去看看！

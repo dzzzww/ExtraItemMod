@@ -17,13 +17,12 @@ namespace ExtraItemMod.Common.GlobalItems
         {
             if (item.type == ItemID.AdamantiteSword)
             {
+                item.damage = 67;
                 item.shoot = ModContent.ProjectileType<AdamantiteSwordP>();
                 item.shootSpeed = 0f;
-
                 // 隐藏原版剑的贴图，并让武器本身不造成近战伤害，都由弹幕负责
                 item.noUseGraphic = true;
                 item.noMelee = true;
-
                 // 使用 Shoot 样式，以便在发射时触发 Shoot 方法
                 item.useStyle = ItemUseStyleID.Shoot;
             }

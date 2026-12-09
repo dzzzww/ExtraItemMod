@@ -1,12 +1,13 @@
 ﻿using Microsoft.Xna.Framework;
 using Terraria;
-using Terraria.Enums;
-using Terraria.ModLoader;
 using Terraria.Audio;
+using Terraria.Enums;
+using Terraria.ID;
+using Terraria.ModLoader;
 
 namespace ExtraItemMod.Projectiles
 {
-    internal class LuminousCrystalThornsP : ModProjectile
+    internal class LuminousCrystalThornsP: ModProjectile
     {
         public const int FadeInDuration = 5;   // 淡入持续时间
         public const int FadeOutDuration = 4;  // 淡出持续时间
@@ -74,8 +75,8 @@ namespace ExtraItemMod.Projectiles
             int HalfProjHeight = Projectile.height / 2;
             // 原版配置，用于"碰撞箱位于精灵图中间"
             DrawOriginOffsetX = 0;
-            DrawOffsetX = -(HalfSpriteWidth - HalfProjWidth);
-            DrawOriginOffsetY = -(HalfSpriteHeight - HalfProjHeight);
+            DrawOffsetX = -(HalfSpriteWidth - HalfProjWidth) ;
+            DrawOriginOffsetY = -(HalfSpriteHeight - HalfProjHeight) ;
         }
 
         public override bool ShouldUpdatePosition()
@@ -97,6 +98,31 @@ namespace ExtraItemMod.Projectiles
             Vector2 end = start + Projectile.velocity * 10f;
             float collisionPoint = 0f; // 不需要这个变量，但作为参数是必需的
             return Collision.CheckAABBvLineCollision(targetHitbox.TopLeft(), targetHitbox.Size(), start, end, CollisionWidth, ref collisionPoint);
+        }
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
+        {
+            // 获取当前弹幕的运动方向作为喷洒基础方向
+            Vector2 baseDirection = Projectile.velocity;
+            if (baseDirection == Vector2.Zero)
+                baseDirection = Vector2.UnitX; // 防止速度为0导致粒子原地不动
+
+            baseDirection.Normalize();
+
+            // 循环生成粒子
+            for (int i = 0; i < 14; i++)
+            {
+                // 决定是紫色还是粉色
+                int dustType = Main.rand.NextBool() ? DustID.PinkTorch : DustID.PurpleTorch;
+                // 计算粒子生成的位置
+                Vector2 spawnPos = Projectile.Center + Main.rand.NextVector2Circular(Projectile.width / 2f, Projectile.height / 2f);
+                // 计算喷洒速度
+                float randomAngle = MathHelper.ToRadians(Main.rand.NextFloat(-45f, 45f));
+                Vector2 sprayVelocity = baseDirection.RotatedBy(randomAngle) * Main.rand.NextFloat(4f, 10f);
+                // 生成粒子
+                Dust dust = Dust.NewDustPerfect(spawnPos, dustType, sprayVelocity, 100, default, Main.rand.NextFloat(1f, 1.7f));
+                dust.noGravity = true; // 关闭重力，让粒子飘散
+                dust.fadeIn = 0.2f;    // 稍微加一点淡入效果
+            }
         }
     }
 }

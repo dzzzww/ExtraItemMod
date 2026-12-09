@@ -1,4 +1,3 @@
-bin/
-obj/
-*.tmod
-.vs/
+"obj/" 
+"bin/" 
+"*.tmod" 

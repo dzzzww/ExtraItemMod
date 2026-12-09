@@ -52,6 +52,10 @@ Projectiles: {
 	AshWindU.DisplayName: Ash Wind U
 	AshWindP.DisplayName: Ash Wind P
 	AdamantiteyoyoProject.DisplayName: Adamantiteyoyo Project
+	// dianhu.DisplayName: dianhu
+	// CrystalBroadswordPP.DisplayName: Crystal Broadsword P P
+	// OrichalcumStaffP.DisplayName: Orichalcum Staff P
+	// FlyingKnifeP.DisplayName: Flying Knife P
 }
 
 Items: {
@@ -159,7 +163,12 @@ Items: {
 	}
 
 	LuminousCrystalThorns: {
-		Tooltip: 以极快的速度刺向敌人
+		Tooltip:
+			'''
+			以极快的速度刺向敌人
+			右键可进行冲刺，但不能造成伤害人
+			有短暂无敌帧
+			'''
 		DisplayName: 流光晶刺
 	}
 
@@ -232,7 +241,11 @@ Items: {
 	}
 
 	CrystalBroadsword: {
-		Tooltip: 每两次挥舞射出一个水晶
+		Tooltip:
+			'''
+			每两次挥舞射出一个水晶
+			第二次击中或碰撞到墙壁碎裂成三块碎片
+			'''
 		DisplayName: 水晶弯刃
 	}
 
@@ -472,6 +485,16 @@ Items: {
 	RoyalWings: {
 		DisplayName: 皇家之翼
 		Tooltip: ""
+	}
+
+	OrichalcumStaff: {
+		DisplayName: 山铜法杖
+		Tooltip: 射出花瓣
+	}
+
+	MythrilStaff: {
+		DisplayName: 秘银法杖
+		Tooltip: 射出电圈
 	}
 }
 

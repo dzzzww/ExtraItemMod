@@ -1,0 +1,12 @@
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\bin\Debug\net8.0\ExtraItemMod.deps.json
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\bin\Debug\net8.0\ExtraItemMod.dll
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\bin\Debug\net8.0\ExtraItemMod.pdb
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.csproj.AssemblyReference.cache
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.AssemblyInfoInputs.cache
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.AssemblyInfo.cs
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.csproj.CoreCompileInputs.cache
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.dll
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\refint\ExtraItemMod.dll
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ExtraItemMod.pdb
+C:\Users\28745\Documents\My Games\Terraria\tModLoader\ModSources\ExtraItemMod\obj\Debug\net8.0\ref\ExtraItemMod.dll

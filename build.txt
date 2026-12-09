@@ -1,3 +1,3 @@
 displayName = ExtraItemMod(更多拓展物品)
 author = wmj
-version = 1.0.10.3
+version = 1.1

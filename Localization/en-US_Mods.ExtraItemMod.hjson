@@ -52,6 +52,10 @@ Projectiles: {
 	AshWindU.DisplayName: Ash Wind U
 	AshWindP.DisplayName: Ash Wind P
 	AdamantiteyoyoProject.DisplayName: Adamantiteyoyo Project
+	dianhu.DisplayName: dianhu
+	CrystalBroadswordPP.DisplayName: Crystal Broadsword P P
+	OrichalcumStaffP.DisplayName: Orichalcum Staff P
+	FlyingKnifeP.DisplayName: Flying Knife P
 }
 
 Items: {
@@ -159,7 +163,12 @@ Items: {
 	}
 
 	LuminousCrystalThorns: {
-		Tooltip: Stab enemies at extreme speed
+		Tooltip:
+			'''
+			Thrusts towards enemies at extreme speed
+			Right-click to dash, but cannot deal damage
+			Grants brief invincibility frames
+			'''
 		DisplayName: Luminous Crystal Thorns
 	}
 
@@ -232,7 +241,11 @@ Items: {
 	}
 
 	CrystalBroadsword: {
-		Tooltip: Shoots a crystal every two swings
+		Tooltip:
+			'''
+			Fires a crystal every two swings.
+			     The crystal shatters into three fragments upon its second hit or wall collision.
+			'''
 		DisplayName: Crystal Broadsword
 	}
 
@@ -471,6 +484,16 @@ Items: {
 	RoyalWings: {
 		DisplayName: Royal Wings
 		Tooltip: ""
+	}
+
+	OrichalcumStaff: {
+		DisplayName: Orichalcum Staff
+		Tooltip: Shoots petals
+	}
+
+	MythrilStaff: {
+		DisplayName: Mythril Staff
+		Tooltip: Shoots electric rings
 	}
 }
 

@@ -1,17 +1,10 @@
 ﻿using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
-using ExtraItemMod.Content.Items.Weapons;
-using ExtraItemMod.Projectiles;
 using System;
-using System.Collections.Generic;
 using System.IO;
-using System.Runtime.CompilerServices;
-using System.Threading;
 using Terraria;
-using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.GameContent;
-using Terraria.GameContent.UI.BigProgressBar;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -118,12 +111,12 @@ namespace ExtraItemMod.Projectiles.yuanban
             if (progress <= 0.5f)
             {
                 float t = progress / 0.5f; // 0到1
-                sizeMultiplier = MathHelper.Lerp(1.2f, 1.6f, t);
+                sizeMultiplier = MathHelper.Lerp(1.2f, 1.5f, t);
             }
             else
             {
                 float t = (progress - 0.5f) / 0.5f;
-                sizeMultiplier = MathHelper.Lerp(1.6f, 1.2f, t);
+                sizeMultiplier = MathHelper.Lerp(1.5f, 1.2f, t);
             }
 
             // 应用到 Size（或直接设置 Projectile.scale）
@@ -175,7 +168,6 @@ namespace ExtraItemMod.Projectiles.yuanban
               effects,                                              // 翻转效果
               0f                                                    // 图层深度（0为默认）
              );
-
             // 由于我们正在进行自定义绘制，阻止它进行默认绘制
             return false;
         }
